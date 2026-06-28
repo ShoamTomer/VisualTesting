@@ -1,0 +1,22 @@
+{
+  "name": "plaee-visual-testing",
+  "version": "1.0.0",
+  "description": "Visual + sanity testing for cms.plaee.cloud using Playwright and Chromatic",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://cms.plaee.cloud/",
+    "chromatic": "dotenv -- chromatic --playwright"
+  },
+  "devDependencies": {
+    "@chromatic-com/playwright": "^0.12.0",
+    "@playwright/test": "^1.49.0",
+    "chromatic": "^11.0.0",
+    "dotenv": "^16.4.5",
+    "dotenv-cli": "^11.0.0",
+    "typescript": "^6.0.3"
+  }
+}
